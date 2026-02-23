@@ -1,0 +1,362 @@
+/* .parent{
+     width: 40%;
+} */
+body{
+  box-sizing: border-box;
+  width:100%;
+  overflow-x: hidden;
+}
+
+
+
+nav ul li a{
+    text-decoration: none;
+    font-size: smaller;
+
+}
+ul{
+    list-style-type: none;
+}
+a{
+    color: black;
+}
+.li2{
+    display: inline-block;
+    position:relative;
+    /* top: 70px; */
+    left: 600px;
+    margin: 8px;
+    letter-spacing: 1px;
+}
+
+.res{
+    margin-top: 100px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+  font-family: "PT Sans", sans-serif;
+  font-weight: 400px;
+  font-style: normal;
+  
+}
+
+
+.sum{
+    margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+}
+.summary{
+    display: flex;
+    position: relative;
+    left: 500px;
+    bottom: 55px;
+
+
+  font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0.5px;
+}
+
+.edu{
+    margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+    
+
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+}
+
+.front{
+    margin-left: 500px;
+    position: relative;
+    bottom: 40px;
+}
+.back{
+    margin-left: 600px;
+    position: relative;
+    bottom: 80px;
+
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+    
+}
+.education{
+      display: flex;
+    position: relative;
+    left: 500px;
+    bottom: 70px;
+
+}
+.front2{
+     margin-left: 500px;
+    position: relative;
+    bottom: 35px;
+
+}
+.back2{
+     margin-left: 600px;
+    position: relative;
+    bottom: 76px;
+
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+
+}
+.hsc{
+     display: flex;
+    position: relative;
+    left: 500px;
+    bottom: 70px;
+}
+.front3{
+    margin-left: 500px;
+    position: relative;
+    bottom: 35px;
+
+}
+.back3{
+     margin-left: 600px;
+    position: relative;
+    bottom: 77px;
+
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+
+}
+.sslc{
+
+     display: flex;
+    position: relative;
+    left: 500px;
+    bottom: 70px;
+}
+.Skills{
+     margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+   
+}
+.ski{
+    /* display: flex; */
+    position: relative;
+    left: 506px;
+    bottom: 70px;
+    margin-top: 50px;
+    /* line-height: 2.5px; */
+
+     font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: 25px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 15px;
+  letter-spacing: 0px;
+     
+}
+.certi{
+     margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+
+}
+.certificate{
+
+        
+    position: relative;
+    left: 500px;
+    bottom: 70px;
+
+    font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0px;
+}
+.pro{
+       margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+}
+.project{
+     margin-left: 500px;
+    position: relative;
+    bottom: 50px;
+
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+}
+.project2{
+     display: flex;
+    position: relative;
+    left: 500px;
+    bottom: 55px;
+
+    font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+}
+.exp{
+    margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+
+}
+.exper1{
+     margin-left: 500px;
+    position: relative;
+    bottom: 50px;
+
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+
+}
+.exper2{
+      display: flex;
+    position: relative;
+    left: 500px;
+    bottom: 55px;
+
+     font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+}
+.personal{
+     margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+
+}
+.personal2 ul li{
+    display: flex;
+    position: relative;
+    left: 470px;
+    bottom: 55px;
+    line-height: 21px;
+
+     font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+
+}
+.pd{
+     margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+}
+.pd2{
+    display: flex;
+    position: relative;
+    left: 470px;
+    bottom: 55px;
+    line-height: 21px;
+
+     font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+
+}
+.declar{
+      margin-top: 50px;
+    margin-left: 70px;
+    color:rgb(54, 186, 238);
+     font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style: normal;
+}
+.declar2{
+      display: flex;
+    position: relative;
+    left: 500px;
+    bottom: 55px;
+
+     font-family: "Baskervville", serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style: normal;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0px;
+}
+footer{
+    margin-top: 100px;
+}
+.ph{
+    margin-left: 90px;
+    line-height: 2px;
+}
+.mail{
+    position: relative;
+    left: 420px;
+    bottom: 48px;
+    line-height: 2px;
+}
+.follow{
+    position: relative;
+     left: 790px;
+    bottom: 96px;
+    line-height: 1px;
+}

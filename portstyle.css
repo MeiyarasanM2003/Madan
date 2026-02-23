@@ -1,0 +1,249 @@
+
+
+body{
+    margin:0px;
+    width:100%;
+    overflow-x: hidden;
+
+    
+}
+img{
+    height: 400px;
+    width: 400px;
+    margin-left: 100px;
+    animation-name: image;
+    animation-duration: 2s;
+    animation-timing-function: ease ;
+    position: relative;
+    animation-iteration-count: 1;
+    
+
+    
+    
+}
+.circle{
+    
+  width: 350px;
+  height: 350px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-size: smaller;
+
+}
+ul{
+    list-style-type: none;
+}
+a{
+    color: black;
+}
+.li2{
+    display: inline-block;
+    position:relative;
+    /* top: 70px; */
+    left: 600px;
+    margin: 8px;
+    letter-spacing: 1px;
+    
+
+ }
+.hel{
+   position: relative;
+   display: block;
+   left: 510px;
+   top: 100px;
+   font-size:5vw;
+   
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 20px;
+  font-style:normal;
+
+  animation-name: img;
+  animation-duration: 2.5s;
+    animation-timing-function:ease;
+    position: relative;
+    animation-iteration-count: 1;
+  
+}
+.sub{
+    position: relative;
+    left: 510px;
+    bottom:270px;
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:20px;
+  font-style:normal;
+
+  animation-name: sub;
+  animation-duration: 2s;
+    animation-timing-function:ease;
+    position: relative;
+    animation-iteration-count: 1;
+
+}
+
+.babysub{
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:5px;
+  font-style:normal;
+  font-size: 13px;
+  word-spacing: 5px;
+  letter-spacing: 0.5px;
+  line-height: 23px;
+}
+
+.pt ul li {
+    text-decoration: none;
+    display: inline;
+    margin: 25px;
+    position: relative;
+    left: 400px;
+    bottom: 200px;
+}
+
+ul li a{
+    text-decoration: none;
+}
+.circle2 .resume{
+    background-color: orange;
+    height: 500px;
+    width: 500px;
+    border: 2px ridge black;
+    border-radius: 50px;
+    object-fit: cover;
+    padding: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+     animation-name: sub;
+  animation-duration: 2.6s;
+    animation-timing-function:ease;
+    position: relative;
+    animation-iteration-count: 1;
+
+    
+}
+
+.circle2 .project{
+    background-color: red;
+    height: 500px;
+    width: 500px;
+    border: 2px ridge black;
+    border-radius: 50px;
+    object-fit: cover;
+    padding: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+      animation-name: sub;
+  animation-duration: 3s;
+    animation-timing-function:ease;
+    position: relative;
+    animation-iteration-count: 1;
+
+    
+}
+
+.circle2 .contact{
+    background-color: aqua;
+    height: 500px;
+    width: 500px;
+    border: 2px ridge black;
+    border-radius: 50px;
+    object-fit: cover;
+    padding: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+      animation-name: sub;
+  animation-duration: 3.6s;
+    animation-timing-function:ease;
+    position: relative;
+    animation-iteration-count: 1;
+
+    
+}
+.circle2 .resume:hover{
+    background-color: white;
+}
+.circle2 .project:hover{
+    background-color: white;
+}
+.circle2 .contact:hover{
+    background-color: white;
+}
+.ph{
+    margin-left: 90px;
+    line-height: 2px;
+}
+.mail{
+    position: relative;
+    left: 420px;
+    bottom: 48px;
+    line-height: 2px;
+}
+.follow{
+    position: relative;
+     left: 790px;
+    bottom: 96px;
+    line-height: 1px;
+}
+/* animation */
+@keyframes image{
+    from{
+        top: 200px;
+        opacity: 0;
+
+    }
+    to{
+        top: 0px;
+        opacity: 1;
+    }
+}
+
+
+@keyframes img{
+    from{
+        /* bottom: 0px; */
+        opacity: 0;
+       
+
+    }
+    to{
+        /* top: 100px; */
+        opacity: 1;
+         /* bottom: 110px */
+    }
+}
+
+@keyframes sub{
+    from{
+        bottom: 0px;
+        opacity: 0;
+       
+
+    }
+    to{
+        opacity: 1;
+         /* bottom: 110px */
+    }
+}
+
+
+@keyframes res{
+    from{
+        bottom: 0px;
+        opacity: 0;
+       
+
+    }
+    to{
+        opacity: 1;
+         /* bottom: 110px */
+    }
+}

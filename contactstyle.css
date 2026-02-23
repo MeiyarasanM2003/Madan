@@ -1,0 +1,177 @@
+body{
+     width:100%;
+    overflow-x: hidden;
+    /* overflow-y: hidden; */
+}
+
+
+
+nav ul li a{
+    text-decoration: none;
+
+}
+ul{
+    list-style-type: none;
+}
+a{
+    color: black;
+}
+
+.li2{
+    display: inline-flex;
+    position:relative;
+    /* top: 70px; */
+    left: 600px;
+    margin: 8px;
+    letter-spacing: 1px;
+    font-size: smaller;
+}
+
+
+.con{
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.condown{
+     position: relative;
+     display:flex;
+     left: 100px;
+
+}
+.ph{
+       position: relative;
+     display:flex;
+     left: 100px;
+}
+.ph1{
+       position: relative;
+     display:flex;
+     left: 100px;
+     /* bottom: 35px; */
+
+}
+.email{
+     position: relative;
+     display:flex;
+     left: 100px;
+     /* bottom: 53px; */
+
+}
+.mailid{
+     position: relative;
+     display:flex;
+     left: 100px;
+     /* bottom: 90px; */
+}
+.name{
+     position: relative;
+     display:flex;
+     left: 480px;
+     bottom: 300px;
+
+}
+.lastname{
+     position: relative;
+     display:block;
+     left: 700px;
+     bottom: 358px;
+
+}
+.mail{
+     position: relative;
+     display:block;
+     left: 480px;
+     bottom: 300px;
+
+}
+.subject{
+    position: relative;
+     display:block;
+     left: 700px;
+     bottom: 359px;
+
+}
+.message{
+
+      position: relative;
+     display:block;
+     left: 480px;
+     bottom: 300px;
+}
+button{
+    padding: auto;
+     position: relative;
+     display:flex;
+     left: 490px;
+     bottom: 300px;
+     padding-top: 1px;
+     padding-bottom:1px;
+     padding-left: 180px;
+     padding-right: 180px;
+     border-radius: 30px;
+     background-color: orange;
+
+}
+button:hover{
+       padding: auto;
+     position: relative;
+     display:flex;
+     left: 490px;
+     bottom: 300px;
+     padding-top: 1px;
+     padding-bottom:1px;
+     padding-left: 180px;
+     padding-right: 180px;
+     border-radius: 30px;
+     background-color: white;
+}
+#name{
+    padding-top: 12px;
+    margin-top: 8px;
+}
+#email{
+        padding-top: 12px;
+        margin-top: 8px;
+}
+#subject{
+        padding-top: 12px;
+        margin-top: 8px;
+}
+#message{
+    /* padding-top: 12px; */
+        margin-top: 8px;
+
+}
+
+.pho{
+    margin-left: 90px;
+    line-height: 2px;
+    position: relative;
+    bottom: 70px;
+}
+.mails{
+    position: relative;
+    left: 420px;
+    /* bottom: 48px; */
+    line-height: 2px;
+    position: relative;
+    bottom: 120px;
+}
+.follows{
+    position: relative;
+     left: 790px;
+    /* bottom: 96px; */
+    line-height: 1px;
+    position: relative;
+    bottom: 175px;
+}
+hr{
+    position: relative;
+    bottom: 110px;
+}
+footer{
+    position: flex;
+    /* overflow-y: hidden; */
+    height: 30px;
+      
+}
